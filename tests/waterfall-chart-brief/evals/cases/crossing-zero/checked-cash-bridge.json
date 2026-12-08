@@ -1,0 +1,54 @@
+{
+  "metric": "Cash balance",
+  "unit": "USD thousands",
+  "period": "Synthetic two-day review",
+  "source": "Fictional cash review, lines 1–5",
+  "status": "Ready",
+  "issues": [],
+  "steps": [
+    {
+      "kind": "open",
+      "label": "Opening cash",
+      "source": "Cash note line 1",
+      "amount": "2.50",
+      "before": "0.00",
+      "after": "2.50"
+    },
+    {
+      "kind": "change",
+      "label": "Supplier deposit",
+      "source": "Cash note line 2",
+      "amount": "-3.50",
+      "before": "2.50",
+      "after": "-1.00"
+    },
+    {
+      "kind": "checkpoint",
+      "label": "Overnight balance",
+      "source": "Cash note line 3",
+      "amount": "-1.00",
+      "before": "-1.00",
+      "after": "-1.00"
+    },
+    {
+      "kind": "change",
+      "label": "Delivery credit",
+      "source": "Cash note line 4",
+      "amount": "3.50",
+      "before": "-1.00",
+      "after": "2.50"
+    },
+    {
+      "kind": "close",
+      "label": "Closing cash",
+      "source": "Cash note line 5",
+      "amount": "2.50",
+      "before": "2.50",
+      "after": "2.50"
+    }
+  ],
+  "opening_total": "2.50",
+  "computed_close": "2.50",
+  "declared_close": "2.50",
+  "net_change": "0.00"
+}

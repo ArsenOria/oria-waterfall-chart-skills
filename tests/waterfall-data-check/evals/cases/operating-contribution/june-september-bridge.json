@@ -1,0 +1,15 @@
+{
+  "metric": "Operating contribution",
+  "unit": "USD thousands",
+  "period": "June to September 2026",
+  "source": "Synthetic contribution ledger, bridge rows 2–8",
+  "rows": [
+    {"label": "June opening", "kind": "open", "amount": "100.00", "source": "Ledger row 2"},
+    {"label": "Volume", "kind": "change", "amount": "25.25", "source": "Ledger row 3"},
+    {"label": "Mix", "kind": "change", "amount": "-12.50", "source": "Ledger row 4"},
+    {"label": "Midpoint", "kind": "checkpoint", "amount": "112.75", "source": "Ledger row 5"},
+    {"label": "Efficiency", "kind": "change", "amount": "9.25", "source": "Ledger row 6"},
+    {"label": "Rework", "kind": "change", "amount": "-2.00", "source": "Ledger row 7"},
+    {"label": "September close", "kind": "close", "amount": "120.00", "source": "Ledger row 8"}
+  ]
+}

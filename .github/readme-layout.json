@@ -1,0 +1,134 @@
+{
+  "brand": "Oria",
+  "brand_url": "https://www.oria.one/",
+  "help_url": "https://www.oria.one/docs",
+  "keyword": "Waterfall Chart",
+  "title": "Oria - Waterfall Chart Claude Skills",
+  "intro": "Reconcile a waterfall chart and prepare a sourced slide brief with open-source Claude skills from",
+  "accent": "1e54cc",
+  "logos": {
+    "light": "assets/brand/wordmark-light.svg",
+    "dark": "assets/brand/wordmark-dark.svg"
+  },
+  "alt": "Waterfall chart with a synthetic operating contribution bridge. The opening is 100, the midpoint is 112.75 and the closing is 120 USD thousands. Floating columns show signed drivers.",
+  "connected": true,
+  "capabilities": [
+    [
+      "Reconcile signed waterfall drivers, checkpoints and closing totals",
+      true,
+      true
+    ],
+    [
+      "Prepare a chart brief with bar anchors, labels and row sources",
+      true,
+      true
+    ],
+    [
+      "Preview a designed deck through the Oria connector for Claude or ChatGPT",
+      false,
+      true
+    ],
+    [
+      "Export an editable PowerPoint file through the Oria connector",
+      false,
+      true
+    ],
+    [
+      "Redesign one slide at a time with the Oria desktop PowerPoint add-in",
+      false,
+      true
+    ]
+  ],
+  "summary": "Use the local skills to reconcile a bridge and prepare a sourced chart brief. Use the separately installed Oria connector to design slides from your reviewed material and export an editable PowerPoint file.",
+  "manual": "Add the signed drivers in order, compare reported checkpoints and closing amounts against the running balance, then specify the opening, change and total bars.",
+  "subscription": "The local scripts are free under MIT. Oria Starter is $19 a month with 60 tokens, Professional is $59 with 200 tokens, and Team is $399 with 1,200 shared tokens for up to 50 accounts. Prices exclude VAT. The 7-day Starter and Professional trial requires a payment method.",
+  "connection": "The local skills read JSON and print a reconciliation or chart brief. Install the Oria connector or PowerPoint add-in separately for slide design.",
+  "license": "MIT",
+  "marketplace": {
+    "name": "oria-waterfall-chart-skills",
+    "plugin": "oria-waterfall-chart",
+    "version": "0.1.0",
+    "author": "Oria (Oria One Inc.)",
+    "description": "Reconcile signed waterfall chart drivers and build a sourced slide brief.",
+    "github_repo": "ArsenOria/oria-waterfall-chart-skills",
+    "published": true
+  },
+  "overview": "Two offline Claude skills help you review a waterfall chart, sometimes called a bridge chart. Each includes a Python 3.9+ standard-library script, synthetic examples, and exact-output evals.\n\n- [Waterfall data check](skills/waterfall-data-check/SKILL.md) reconciles signed changes, reported checkpoints and the closing total.\n- [Waterfall chart brief](skills/waterfall-chart-brief/SKILL.md) specifies bar anchors, axis units, labels, source locators and a takeaway.\n\nA waterfall chart shows how increases and decreases move an opening value to a closing value. [Microsoft's waterfall chart guide](https://support.microsoft.com/en-us/excel/create-a-waterfall-chart)",
+  "quick_start_heading": "Reconcile a bridge and build the chart brief",
+  "quick_start": "Run these commands from the repository root with Python 3.9 or newer.\n\n```sh\npython3 skills/waterfall-data-check/scripts/check_bridge.py examples/june-september-bridge.json\npython3 skills/waterfall-data-check/scripts/check_bridge.py examples/june-september-bridge.json --format json > checked-bridge.json\npython3 skills/waterfall-chart-brief/scripts/build_brief.py checked-bridge.json\n```\n\nThe bridge is Ready. Opening is 100.00 and closing is 120.00 USD thousands. The 112.75 checkpoint reconciles, and Volume is the largest recorded driver by magnitude at +25.25. [Input](examples/june-september-bridge.json) · [Data check](examples/data-check.md) · [Chart brief](examples/chart-brief.md) · [Synthetic source](examples/contribution-ledger.md)",
+  "installed_audit": "After installing the plugin, open Claude Code with the [example inputs](examples/README.md) in the working folder.\n\n> Use waterfall-data-check on june-september-bridge.json and report any discrepancies.\n\n> Use waterfall-chart-brief on checked-bridge.json and show the bar anchors and signed labels.\n\nOpen the original ledger and check the referenced rows before presenting. [Installed Claude Code run records](tests/README.md)",
+  "install_extracted": "Download or clone this repository. Add the extracted folder as a marketplace and install the plugin. The two example prompts were verified in Claude Code 2.1.316 using an isolated local plugin load.",
+  "install_github": "Enter these commands at the Claude Code prompt to install both skills from this repository.",
+  "install_package": "For a client that accepts individual skills, zip one folder under `skills/` with the repository's LICENSE and NOTICE. Keep each `SKILL.md`, `scripts/`, and `references/` together. The commands require Python 3.9 or newer.",
+  "install_update": "Refresh the marketplace after downloading changes and rerun the quick start to check that the examples match the installed version.",
+  "skills": [
+    {
+      "path": "skills/waterfall-data-check/SKILL.md",
+      "name": "Waterfall data check",
+      "ask": "Do these signed changes reconcile the opening, checkpoint and closing amounts?",
+      "output": "Markdown or JSON with each running balance and any discrepancies."
+    },
+    {
+      "path": "skills/waterfall-chart-brief/SKILL.md",
+      "name": "Waterfall chart brief",
+      "ask": "Turn this Ready reconciliation into a sourced waterfall chart brief.",
+      "output": "Markdown with geometry, signs, source locators and a takeaway."
+    }
+  ],
+  "exports": [
+    {
+      "task": "Audit a waterfall bridge",
+      "report": "Local bridge with signed rows, unit, period and sources (JSON)",
+      "example": "examples/june-september-bridge.json"
+    },
+    {
+      "task": "Prepare the waterfall chart brief",
+      "report": "Ready data-check output (JSON)",
+      "example": "examples/checked-bridge.json"
+    }
+  ],
+  "export_note": "Keep one measure and one unit throughout the bridge. Record the reporting period and a source locator for each row.",
+  "csv_workflow": "Run both skills on your machine. Use the verified endpoints and signed labels in your charting tool. Mark opening, checkpoint and closing points as totals. [Microsoft's waterfall chart guide](https://support.microsoft.com/en-us/excel/create-a-waterfall-chart)",
+  "connector_workflow": "Install the official Oria connector in Claude or ChatGPT and share the relevant reviewed data and brief. Check the preview and request editable PowerPoint export. Inspect the signs, column anchors, labels and source note in the finished slide. [Oria connection FAQ](https://www.oria.one/docs/connect/faq)",
+  "connect_steps": "1. Install the official connector for your chat client or install the PowerPoint add-in. [Claude](https://www.oria.one/docs/connect/claude) · [ChatGPT](https://www.oria.one/docs/connect/chatgpt) · [PowerPoint](https://www.oria.one/docs/connect/powerpoint)\n2. Sign in with an eligible Oria account. Check the plan and token balance before requesting designs. [Billing and usage](https://www.oria.one/docs/billing/overview)\n3. Share the relevant reviewed brief. Check the preview and request editable PowerPoint export through the connector.",
+  "trust": "The bundled scripts read the named JSON files locally and make no network calls. The example is synthetic. Share material you are authorized to send when you use Oria’s hosted workflow. Oria says Starter may retain presentation content for history and reuse. It documents different retention terms for Professional, Team, and Enterprise. [Oria data storage](https://www.oria.one/docs/security/data-storage)",
+  "limits": "The checker validates the arithmetic and the supplied source locators. Review the underlying evidence for measure definitions, dates and driver attribution. It accepts finite amounts with up to two fractional digits and calculates exact hundredths. The chart brief supplies bar endpoints in Markdown. The preview is illustrative. [Bridge format](skills/waterfall-data-check/references/bridge.md) · [Chart layout](skills/waterfall-chart-brief/references/layout.md)\n\nThe Oria PowerPoint web add-in inserts the selected design as a picture. Use a supported Microsoft 365 desktop version to work with editable elements in PowerPoint. The separately installed Claude and ChatGPT connectors can export an editable PowerPoint file. [Oria connection FAQ](https://www.oria.one/docs/connect/faq)",
+  "faq": [
+    {
+      "question": "What does a waterfall chart show?",
+      "answer": "It shows how a starting value moves as positive and negative changes add to the running balance. Starting, checkpoint and final totals can be anchored at zero. [Microsoft's waterfall chart guide](https://support.microsoft.com/en-us/excel/create-a-waterfall-chart)"
+    },
+    {
+      "question": "How do I calculate the ending balance in a bridge?",
+      "answer": "Start with the opening value and apply the signed changes in chart order. Compare the calculated balance with a reported checkpoint or closing total as you reach it. In this example, 100.00 plus 25.25 minus 12.50 plus 9.25 minus 2.00 equals 120.00. [Data check](examples/data-check.md)"
+    },
+    {
+      "question": "Why is a subtotal a separate bar?",
+      "answer": "It displays the running amount at a point in the sequence. A checkpoint of 112.75 can be drawn from zero without adding 112.75 to the rest of the bridge. In Office, select the individual point and choose Set as Total. [Microsoft's waterfall chart guide](https://support.microsoft.com/en-us/excel/create-a-waterfall-chart)"
+    },
+    {
+      "question": "Can a waterfall chart cross zero?",
+      "answer": "Yes. A change can have endpoints on opposite sides of zero. Use both signed endpoints and keep the zero baseline visible. [Chart layout](skills/waterfall-chart-brief/references/layout.md)"
+    },
+    {
+      "question": "How can I use this brief in a PowerPoint slide?",
+      "answer": "Use the approved endpoints, signs and sources to construct the chart in PowerPoint, or share the reviewed brief through Oria’s separately installed connector to design the slide. Inspect the actual output against the brief. [PowerPoint charts](https://support.microsoft.com/en-us/powerpoint/training/use-charts-and-graphs-in-your-presentation) · [Oria connection FAQ](https://www.oria.one/docs/connect/faq)"
+    }
+  ],
+  "sponsor": "Use or share the skills under MIT, or open an issue with synthetic inputs if you find a problem. For hosted slide design and PowerPoint export, see [Oria](https://www.oria.one/).",
+  "contributing": "Include a small synthetic bridge or Ready audit and describe expected and observed behavior. Run the [offline tests](tests/README.md) before opening a pull request.",
+  "official_related": true,
+  "related": [
+    {
+      "name": "Oria Marimekko Chart Claude Skills",
+      "url": "https://github.com/ArsenOria/oria-marimekko-chart-skills",
+      "why": "Check a variable-width stacked chart and prepare a sourced chart brief."
+    },
+    {
+      "name": "Oria Consulting Slides Claude Skills",
+      "url": "https://github.com/ArsenOria/oria-consulting-slides-skills",
+      "why": "Review the action title, layout and supporting evidence for your chart slide."
+    }
+  ],
+  "connection_url": "https://www.oria.one/resources/install-oria-in-claude-and-chatgpt"
+}

@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Specify a waterfall slide using this Ready audit with exact bar anchors.",
+    "Write sourced labels and a takeaway for this validated contribution bridge.",
+    "Draft a waterfall chart brief that labels the checkpoint and preserves signed changes."
+  ],
+  "should_not_trigger": [
+    "Check whether the closing balance matches these unsorted amounts.",
+    "Draw a Marimekko chart with these segment shares.",
+    "Look up the latest revenue for this company."
+  ]
+}

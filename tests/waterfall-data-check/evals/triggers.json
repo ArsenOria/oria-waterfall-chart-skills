@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Audit this opening and closing waterfall bridge for mismatches.",
+    "Check whether these signed drivers reconcile to the reported quarterly subtotal.",
+    "Verify the arithmetic and source locators in this contribution bridge."
+  ],
+  "should_not_trigger": [
+    "Write a slide brief from this Ready waterfall audit.",
+    "Design a pie chart from these category shares.",
+    "Suggest a better title for my final slide."
+  ]
+}

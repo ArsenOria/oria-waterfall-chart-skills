@@ -1,0 +1,14 @@
+{
+  "name": "oria-waterfall-chart-skills",
+  "owner": {
+    "name": "Oria (Oria One Inc.)"
+  },
+  "plugins": [
+    {
+      "name": "oria-waterfall-chart",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Reconcile signed waterfall chart drivers and build a sourced slide brief."
+    }
+  ]
+}

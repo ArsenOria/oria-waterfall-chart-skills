@@ -1,0 +1,7 @@
+{
+  "script": "skills/waterfall-chart-brief/scripts/build_brief.py",
+  "args": [
+    "checked-cash-bridge.json"
+  ],
+  "expected": "expected.md"
+}

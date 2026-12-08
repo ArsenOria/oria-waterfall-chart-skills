@@ -1,0 +1,40 @@
+{
+  "id": "skill-comparison",
+  "right_title": "Oria connector",
+  "right_kind": "documented",
+  "story": {
+    "headline": ["Waterfall", "chart"],
+    "description": "Reconcile a bridge and prepare a sourced slide brief.",
+    "result": {
+      "label": "Claude bridge reconciliation",
+      "value": "Ready · +20.00",
+      "detail": "Opening 100.00 and closing 120.00. The 112.75 checkpoint reconciles."
+    },
+    "draft": {
+      "label": "Source contribution ledger",
+      "headline": "June to September bridge",
+      "rows": [["Opening / closing", "100.00 / 120.00"], ["Volume / mix", "+25.25 / −12.50"], ["Midpoint", "112.75"], ["Efficiency / rework", "+9.25 / −2.00"]],
+      "note": "The checkpoint reports the balance without changing it.",
+      "highlight": false
+    },
+    "slide": {
+      "eyebrow": "Operating contribution / USD thousands",
+      "headline": "Contribution rose from 100 to 120",
+      "label": "Illustrative chart brief for Oria",
+      "exhibit": {
+        "type": "waterfall",
+        "steps": [
+          {"label": "Start", "kind": "total", "value": 100},
+          {"label": "Volume", "kind": "delta", "value": 25.25},
+          {"label": "Mix", "kind": "delta", "value": -12.5},
+          {"label": "Midpoint", "kind": "total", "value": 112.75},
+          {"label": "Efficiency", "kind": "delta", "value": 9.25},
+          {"label": "Rework", "kind": "delta", "value": -2},
+          {"label": "Close", "kind": "total", "value": 120}
+        ]
+      },
+      "note": "Synthetic ledger, rows 2–8. Largest change: volume, +25.25."
+    },
+    "flow": ["Reconcile signed drivers", "Set total and change bar anchors", "Use the reviewed brief with Oria"]
+  }
+}

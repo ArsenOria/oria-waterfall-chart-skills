@@ -1,0 +1,7 @@
+{
+  "script": "skills/waterfall-data-check/scripts/check_bridge.py",
+  "args": [
+    "mismatched-bridge.json"
+  ],
+  "expected": "expected.md"
+}

@@ -1,0 +1,70 @@
+{
+  "metric": "Operating contribution",
+  "unit": "USD thousands",
+  "period": "June to September 2026",
+  "source": "Synthetic contribution ledger, bridge rows 2–8",
+  "status": "Ready",
+  "issues": [],
+  "steps": [
+    {
+      "kind": "open",
+      "label": "June opening",
+      "source": "Ledger row 2",
+      "amount": "100.00",
+      "before": "0.00",
+      "after": "100.00"
+    },
+    {
+      "kind": "change",
+      "label": "Volume",
+      "source": "Ledger row 3",
+      "amount": "25.25",
+      "before": "100.00",
+      "after": "125.25"
+    },
+    {
+      "kind": "change",
+      "label": "Mix",
+      "source": "Ledger row 4",
+      "amount": "-12.50",
+      "before": "125.25",
+      "after": "112.75"
+    },
+    {
+      "kind": "checkpoint",
+      "label": "Midpoint",
+      "source": "Ledger row 5",
+      "amount": "112.75",
+      "before": "112.75",
+      "after": "112.75"
+    },
+    {
+      "kind": "change",
+      "label": "Efficiency",
+      "source": "Ledger row 6",
+      "amount": "9.25",
+      "before": "112.75",
+      "after": "122.00"
+    },
+    {
+      "kind": "change",
+      "label": "Rework",
+      "source": "Ledger row 7",
+      "amount": "-2.00",
+      "before": "122.00",
+      "after": "120.00"
+    },
+    {
+      "kind": "close",
+      "label": "September close",
+      "source": "Ledger row 8",
+      "amount": "120.00",
+      "before": "120.00",
+      "after": "120.00"
+    }
+  ],
+  "opening_total": "100.00",
+  "computed_close": "120.00",
+  "declared_close": "120.00",
+  "net_change": "+20.00"
+}
